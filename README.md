@@ -1,3 +1,5 @@
+> **Moved.** This package now lives in [mirafive/sdk-js](https://github.com/mirafive/sdk-js/tree/main/packages/astro). This repository is archived: open issues and pull requests there.
+
 # @mirafive/astro
 
 MIRA FIVE for Astro: one integration line puts consent-aware analytics on every page. Astro
